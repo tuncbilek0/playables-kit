@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Neon Breaker</title>
+    <link rel="stylesheet" href="../../shared/style.css" />
+  </head>
+  <body>
+    <div id="wrap">
+      <div id="fallback">Yükleniyor…</div>
+      <canvas id="c"></canvas>
+    </div>
+
+    <!--
+      The Playables SDK is the ONE permitted external script. Everything else in
+      this bundle is local, so the game makes no other network requests.
+      Outside Playables this 404s harmlessly and ytshim falls back to dev mode.
+    -->
+    <script src="https://www.youtube.com/game_api/v1"></script>
+
+    <script src="../../shared/ytshim.js"></script>
+    <script src="../../shared/audio.js"></script>
+    <script src="../../shared/core.js"></script>
+    <script src="../../shared/ui.js"></script>
+    <script src="game.js"></script>
+    <script>
+      // Remove the no-JS notice once the canvas is live.
+      var fb = document.getElementById('fallback');
+      if (fb) fb.parentNode.removeChild(fb);
+    </script>
+  </body>
+</html>

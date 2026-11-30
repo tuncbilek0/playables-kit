@@ -1,0 +1,9 @@
+# Build output (CI rebuilds it; release zips are attached to GitHub releases)
+dist/
+
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

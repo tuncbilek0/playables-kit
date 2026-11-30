@@ -1,0 +1,35 @@
+{
+  "name": "playables-kit",
+  "version": "1.0.0",
+  "description": "A dependency-free HTML5 game kit for YouTube Playables, with three complete, certification-ready example games.",
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "levels": "node tools/gen-levels.mjs",
+    "test": "node tools/smoke.mjs",
+    "build": "node tools/build.mjs",
+    "zip": "node tools/zip.mjs",
+    "check": "node tools/smoke.mjs && node tools/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "youtube-playables",
+    "html5-game",
+    "canvas",
+    "game-engine",
+    "procedural-audio",
+    "webaudio"
+  ],
+  "author": "Ramazan Tunçbilek (https://rtechon.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tuncbilek0/playables-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tuncbilek0/playables-kit/issues"
+  },
+  "homepage": "https://github.com/tuncbilek0/playables-kit#readme"
+}

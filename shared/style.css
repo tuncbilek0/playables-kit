@@ -1,0 +1,51 @@
+/**
+ * Shared page shell. The canvas fills whatever box the Playables container
+ * gives us — no fixed sizes, no fullscreen requirement (cert error #8).
+ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0a0c1e;
+  /* Stop the browser from hijacking drags as scroll/zoom gestures. */
+  touch-action: none;
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+#wrap {
+  position: fixed;
+  inset: 0;
+  display: block;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  /* Respect notches/rounded corners without reserving space we don't need. */
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+/* Visible only if scripts fail to run at all. */
+#fallback {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8a93c4;
+  font-size: 15px;
+  text-align: center;
+  padding: 24px;
+}

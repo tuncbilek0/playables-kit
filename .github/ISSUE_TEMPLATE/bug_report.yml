@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in a game or the kit doesn't work as expected
+labels: [bug]
+body:
+  - type: dropdown
+    id: game
+    attributes:
+      label: Where does it happen?
+      options:
+        - Prism Sort
+        - Neon Breaker
+        - Cube Blast
+        - Shared kit (shared/)
+        - Tools (build, zip, smoke test)
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. npm run dev
+        2. Open Prism Sort, level 12
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device, browser and screen size
+      placeholder: Pixel 8, Chrome 142, portrait
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Running inside Playables?
+      options:
+        - No, local development
+        - Yes, inside YouTube Playables
+        - Static host (dist/ bundle)

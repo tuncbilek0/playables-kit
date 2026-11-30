@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Oyunlar</title>
+    <style>
+      :root {
+        --bg: #0a0c1e;
+        --card: #161a33;
+        --line: rgba(140, 165, 255, 0.18);
+        --text: #eef1ff;
+        --muted: #949dc9;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        min-height: 100vh;
+        background: radial-gradient(120% 90% at 50% 0%, #1d2450 0%, var(--bg) 60%);
+        color: var(--text);
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        padding: 48px 20px 64px;
+      }
+      .wrap {
+        max-width: 880px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: clamp(28px, 6vw, 40px);
+        letter-spacing: -0.02em;
+      }
+      .sub {
+        color: var(--muted);
+        margin-top: 8px;
+        font-size: 15px;
+        line-height: 1.6;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+        margin-top: 32px;
+      }
+      .card {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 20px;
+        transition: transform 0.15s ease, border-color 0.15s ease;
+      }
+      .card:hover {
+        transform: translateY(-3px);
+        border-color: rgba(140, 165, 255, 0.45);
+      }
+      .dot {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        margin-bottom: 14px;
+      }
+      .card h2 {
+        font-size: 19px;
+        margin-bottom: 6px;
+      }
+      .card p {
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.55;
+      }
+      .tag {
+        display: inline-block;
+        margin-top: 12px;
+        font-size: 12px;
+        color: var(--muted);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 3px 10px;
+      }
+      .note {
+        margin-top: 36px;
+        padding: 16px 18px;
+        border-left: 3px solid #5b6bff;
+        background: rgba(91, 107, 255, 0.08);
+        border-radius: 0 10px 10px 0;
+        font-size: 14px;
+        line-height: 1.65;
+        color: var(--muted);
+      }
+      code {
+        background: rgba(255, 255, 255, 0.07);
+        padding: 2px 6px;
+        border-radius: 5px;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>YouTube Playables — oyunlar</h1>
+      <p class="sub">
+        Üç HTML5 oyunu. Hepsi tek dosyaya paketleniyor, Playables SDK dışında hiçbir ağ isteği yapmıyor.
+        Geliştirme sürümleri aşağıda; gönderime hazır sürümler <code>dist/</code> klasöründe.
+      </p>
+
+      <div class="grid">
+        <a class="card" href="games/prism-sort/">
+          <div class="dot" style="background: linear-gradient(135deg, #ff4d6d, #4dd4ff)"></div>
+          <h2>Prism Sort</h2>
+          <p>Renk ayırma bulmacası. 120 elle doğrulanmış bölüm, ipucu ve ek tüp sistemi.</p>
+          <span class="tag">Bulmaca</span>
+        </a>
+
+        <a class="card" href="games/neon-breaker/">
+          <div class="dot" style="background: linear-gradient(135deg, #4dd4ff, #6bdf7c)"></div>
+          <h2>Neon Breaker</h2>
+          <p>Nişan al, top akışı fırlat, inen duvarı yık. Bomba tuğlalar ve top toplama.</p>
+          <span class="tag">Aksiyon / beceri</span>
+        </a>
+
+        <a class="card" href="games/cube-blast/">
+          <div class="dot" style="background: linear-gradient(135deg, #b56bff, #ffd93d)"></div>
+          <h2>Cube Blast</h2>
+          <p>8×8 tahtaya blok yerleştir, sıraları patlat. Combo çarpanı ve sıra hedefi.</p>
+          <span class="tag">Bulmaca / strateji</span>
+        </a>
+      </div>
+
+      <div class="note">
+        <strong>Bu sayfa sadece yerel test içindir.</strong> Playables'a bu hub değil, her oyun
+        <em>ayrı ayrı</em> gönderilir. Gönderim dosyaları: <code>dist/&lt;oyun&gt;/index.html</code>.
+        Ayrıntılar için <code>SUBMISSION.md</code>.
+      </div>
+    </div>
+  </body>
+</html>
